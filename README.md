@@ -1,16 +1,62 @@
-## Hi there 👋
+# Xibz
 
-<!--
-**Xibz34/Xibz34** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Independent validator & infrastructure operator.
 
-Here are some ideas to get you started:
+I focus on early-stage and VC-backed networks where reliability, monitoring, and operational discipline matter.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## What I Do
+
+- Cosmos SDK validator operations
+- Slashing risk reduction
+- Infrastructure monitoring & alert systems
+- Upgrade & incident management
+- Production-oriented documentation
+
+I treat validators as infrastructure — not participation.
+
+---
+
+## Public Work
+
+### 🔹 Validator Monitoring Suite
+Modular monitoring framework with:
+- Service health checks
+- RPC reachability checks
+- Jailed detection
+- Unified runner architecture
+
+Focus: early detection & automation.
+
+### 🔹 Cosmos Validator Playbook
+Operational documentation covering:
+- Key management best practices
+- Upgrade processes
+- Incident postmortems
+- Validator runbooks
+
+Focus: operational maturity.
+
+---
+
+## Operational Philosophy
+
+Monitoring before scaling.  
+Security before uptime.  
+Incidents must produce system improvement.
+
+---
+
+## Collaboration
+
+Open to:
+- Early validator programs
+- Testnet bootstrapping
+- VC-backed infrastructure participation
+- Mainnet readiness phases
+
+---
+
+Based in Türkiye  
+Independent Operator
