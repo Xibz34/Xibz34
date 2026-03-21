@@ -29,6 +29,17 @@ Modular monitoring framework with:
 
 Focus: early detection & automation.
 
+### 🤖 StanderAI
+AI-powered social media automation for the StandX DeFi ecosystem:
+- Live market data integration (StandX Perps API)
+- GPT-4o-mini content generation
+- Multi-platform publishing (X/Twitter + Binance Square)
+- Autonomous monitoring and alert systems
+
+Focus: autonomous agents on real infrastructure.
+
+---
+
 ### 🔹 Cosmos Validator Playbook
 Operational documentation covering:
 - Key management best practices
